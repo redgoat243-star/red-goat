@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RED GOAT MUSIC</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="music-app">
+
+    <aside class="music-sidebar">
+        <h2>🐐 RED GOAT</h2>
+        <h3>MUSIC</h3>
+
+        <a href="index.html">🏠 School Home</a>
+        <a href="music.html">🎵 Music Home</a>
+        <a href="#library">📀 Library</a>
+        <a href="#player">🎧 Player</a>
+    </aside>
+
+    <main class="music-main">
+        <header class="music-header">
+            <h1>RED GOAT MUSIC</h1>
+            <input type="search" id="musicSearch"
+                   placeholder="Search music...">
+        </header>
+
+        <section>
+            <h2>Discover Music</h2>
+            <div class="music-categories">
+                <button onclick="filterMusic('All')">All</button>
+                <button onclick="filterMusic('Afrobeat')">Afrobeat</button>
+                <button onclick="filterMusic('Amapiano')">Amapiano</button>
+                <button onclick="filterMusic('Hip Hop')">Hip Hop</button>
+                <button onclick="filterMusic('Gospel')">Gospel</button>
+                <button onclick="filterMusic('Bongo Flava')">Bongo Flava</button>
+                <button onclick="filterMusic('R&B')">R&B</button>
+                <button onclick="filterMusic('Reggae')">Reggae</button>
+                <button onclick="filterMusic('Dancehall')">Dancehall</button>
+                <button onclick="filterMusic('Pop')">Pop</button>
+            </div>
+        </section>
+
+        <section id="library">
+            <h2>Music Library</h2>
+
+            <div class="music-library" id="musicList">
+
+                <article class="music-card" data-category="Afrobeat">
+                    <div class="music-cover">🎵</div>
+                    <h3>Afrobeat Instrumental</h3>
+                    <p>Afrobeat</p>
+                    <button onclick="playSong(this)">▶ Play</button>
+                    <audio src="music/afrobeat.mp3"></audio>
+                </article>
+
+                <article class="music-card" data-category="Amapiano">
+                    <div class="music-cover">🎹</div>
+                    <h3>Amapiano Instrumental</h3>
+                    <p>Amapiano</p>
+                    <button onclick="playSong(this)">▶ Play</button>
+                    <audio src="music/amapiano.mp3"></audio>
+                </article>
+
+                <article class="music-card" data-category="Hip Hop">
+                    <div class="music-cover">🎤</div>
+                    <h3>Hip Hop Instrumental</h3>
+                    <p>Hip Hop</p>
+                    <button onclick="playSong(this)">▶ Play</button>
+                    <audio src="music/hiphop.mp3"></audio>
+                </article>
+
+                <article class="music-card" data-category="Gospel">
+                    <div class="music-cover">🎼</div>
+                    <h3>Gospel Instrumental</h3>
+                    <p>Gospel</p>
+                    <button onclick="playSong(this)">▶ Play</button>
+                    <audio src="music/gospel.mp3"></audio>
+                </article>
+
+                <article class="music-card" data-category="Bongo Flava">
+                    <div class="music-cover">🎧</div>
+                    <h3>Bongo Flava Instrumental</h3>
+                    <p>Bongo Flava</p>
+                    <button onclick="playSong(this)">▶ Play</button>
+                    <audio src="music/bongo.mp3"></audio>
+                </article>
+
+                <article class="music-card" data-category="R&B">
+                    <div class="music-cover">💿</div>
+                    <h3>R&B Instrumental</h3>
+                    <p>R&B</p>
+                    <button onclick="playSong(this)">▶ Play</button>
+                    <audio src="music/rnb.mp3"></audio>
+                </article>
+
+                <article class="music-card" data-category="Reggae">
+                    <div class="music-cover">🌴</div>
+                    <h3>Reggae Instrumental</h3>
+                    <p>Reggae</p>
+                    <button onclick="playSong(this)">▶ Play</button>
+                    <audio src="music/reggae.mp3"></audio>
+                </article>
+
+                <article class="music-card" data-category="Dancehall">
+                    <div class="music-cover">🔥</div>
+                    <h3>Dancehall Instrumental</h3>
+                    <p>Dancehall</p>
+                    <button onclick="playSong(this)">▶ Play</button>
+                    <audio src="music/dancehall.mp3"></audio>
+                </article>
+
+                <article class="music-card" data-category="Pop">
+                    <div class="music-cover">⭐</div>
+                    <h3>Pop Instrumental</h3>
+                    <p>Pop</p>
+                    <button onclick="playSong(this)">▶ Play</button>
+                    <audio src="music/pop.mp3"></audio>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="music-player" id="player">
+            <h3 id="nowPlaying">RED GOAT MUSIC PLAYER</h3>
+            <audio id="mainAudio" controls></audio>
+        </section>
+
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

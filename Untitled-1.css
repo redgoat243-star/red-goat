@@ -1,0 +1,95 @@
+
+/* RED GOAT SCHOOL - GALLERY, TEACHERS & NEWS */
+
+.page-banner h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.gallery,
+.teachers,
+.news {
+    padding: 65px 7%;
+    text-align: center;
+    background: #f7f7f7;
+}
+
+.gallery h2,
+.teachers h2,
+.news h2 {
+    margin-bottom: 35px;
+    color: #111;
+}
+
+.gallery-container,
+.teacher-container,
+.news-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.gallery-card,
+.teacher-card,
+.news-card {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px #00000015;
+    transition: 0.3s ease;
+    text-align: center;
+}
+
+.gallery-card:hover,
+.teacher-card:hover,
+.news-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px #00000025;
+}
+
+.gallery-card img,
+.teacher-card img,
+.news-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.gallery-card h3,
+.teacher-card h3,
+.news-card h3 {
+    padding: 18px;
+    color: #111;
+}
+
+.teacher-card p,
+.news-card p {
+    padding: 0 18px 20px;
+    color: #666;
+    line-height: 1.7;
+}
+
+.news-card span {
+    display: block;
+    color: #b71c1c;
+    font-weight: bold;
+    padding: 0 15px 20px;
+}
+
+@media (max-width: 768px) {
+    .gallery-container,
+    .teacher-container,
+    .news-container {
+        grid-template-columns: 1fr;
+    }
+
+    .page-banner h1 {
+        font-size: 30px;
+    }
+
+    .gallery,
+    .teachers,
+    .news {
+        padding: 45px 5%;
+    }
+}
